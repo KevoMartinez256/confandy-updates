@@ -1,44 +1,59 @@
 {
-  "version": "1.4.7",
-  "build_number": 129,
-  "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.7/confandy_1.4.7_setup.exe",
+  "version": "1.4.8",
+  "build_number": 130,
+  "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.8/confandy_1.4.8_setup.exe",
   "release_notes": [
-    "Confandy 1.4.7 build 129",
-    "- Impresion de hojas con margen interior de seguridad de 5 mm y centrado proporcional.",
-    "- Escala del controlador fijada al 100%; el ajuste al area imprimible lo realiza la aplicacion.",
-    "- Conserva impresora configurada, orientacion automatica y tickets de 68/80 mm."
+    "Confandy 1.4.8 (130)",
+    "Reportes de apartados y por cobrar: abonos y saldo calculados hasta el cierre de la fecha final consultada. Un abono posterior ya no modifica el saldo de un corte anterior.",
+    "El reporte de ventas aplica el mismo corte a las ventas vinculadas con creditos y apartados. Cobranza conserva los abonos efectuados dentro del intervalo consultado.",
+    "Edicion de creditos: conserva la venta, folio y comprobantes originales; corrige el rechazo por folio duplicado.",
+    "Las notas liquidadas por completo no pueden modificarse. Los apartados entregados tampoco. La autorizacion de edicion se valida en el servidor mediante la clave registrada para el usuario y la nota.",
+    "Los cambios manuales de precio se permiten durante la captura inicial, con clave; no al editar una nota generada.",
+    "Editar apartados conserva sus abonos y fechas. Los ajustes de reserva mantienen el historial de movimientos.",
+    "Inventario de Apartados es virtual y de solo consulta. Las reservas reducen el disponible de la ubicacion de origen. Corregido el refresco de inventario cuando coincide con otra consulta en curso.",
+    "Se conservan las correcciones de impresion de la version 1.4.7."
   ],
-  "published_at": "2026-11-13T23:52:11Z",
-  "installer_name": "confandy_1.4.7_setup.exe",
-  "sha256": "bc41128fd2fd35a1a762d227f27b542dd0f05e5e823fc3e7e207a317c9290a19",
+  "published_at": "2026-12-03T16:54:07Z",
+  "installer_name": "confandy_1.4.8_setup.exe",
+  "sha256": "344e07926627f15c9c4083aac7ec85ebc7097155294cbc1bec9414dcd7c2da76",
   "platforms": {
     "windows": {
-      "version": "1.4.7",
-      "build_number": 129,
-      "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.7/confandy_1.4.7_setup.exe",
+      "version": "1.4.8",
+      "build_number": 130,
+      "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.8/confandy_1.4.8_setup.exe",
       "release_notes": [
-        "Confandy 1.4.7 build 129",
-        "- Impresion de hojas con margen interior de seguridad de 5 mm y centrado proporcional.",
-        "- Escala del controlador fijada al 100%; el ajuste al area imprimible lo realiza la aplicacion.",
-        "- Conserva impresora configurada, orientacion automatica y tickets de 68/80 mm."
+        "Confandy 1.4.8 (130)",
+        "Reportes de apartados y por cobrar: abonos y saldo calculados hasta el cierre de la fecha final consultada. Un abono posterior ya no modifica el saldo de un corte anterior.",
+        "El reporte de ventas aplica el mismo corte a las ventas vinculadas con creditos y apartados. Cobranza conserva los abonos efectuados dentro del intervalo consultado.",
+        "Edicion de creditos: conserva la venta, folio y comprobantes originales; corrige el rechazo por folio duplicado.",
+        "Las notas liquidadas por completo no pueden modificarse. Los apartados entregados tampoco. La autorizacion de edicion se valida en el servidor mediante la clave registrada para el usuario y la nota.",
+        "Los cambios manuales de precio se permiten durante la captura inicial, con clave; no al editar una nota generada.",
+        "Editar apartados conserva sus abonos y fechas. Los ajustes de reserva mantienen el historial de movimientos.",
+        "Inventario de Apartados es virtual y de solo consulta. Las reservas reducen el disponible de la ubicacion de origen. Corregido el refresco de inventario cuando coincide con otra consulta en curso.",
+        "Se conservan las correcciones de impresion de la version 1.4.7."
       ],
-      "published_at": "2026-11-13T23:52:11Z",
-      "installer_name": "confandy_1.4.7_setup.exe",
-      "sha256": "bc41128fd2fd35a1a762d227f27b542dd0f05e5e823fc3e7e207a317c9290a19"
+      "published_at": "2026-12-03T16:54:07Z",
+      "installer_name": "confandy_1.4.8_setup.exe",
+      "sha256": "344e07926627f15c9c4083aac7ec85ebc7097155294cbc1bec9414dcd7c2da76"
     },
     "android": {
-      "version": "1.4.7",
-      "build_number": 129,
-      "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.7/confandy_android_1.4.7.apk",
+      "version": "1.4.8",
+      "build_number": 130,
+      "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.8/confandy_android_1.4.8.apk",
       "release_notes": [
-        "Confandy 1.4.7 build 129",
-        "- Impresion de hojas con margen interior de seguridad de 5 mm y centrado proporcional.",
-        "- Escala del controlador fijada al 100%; el ajuste al area imprimible lo realiza la aplicacion.",
-        "- Conserva impresora configurada, orientacion automatica y tickets de 68/80 mm."
+        "Confandy 1.4.8 (130)",
+        "Reportes de apartados y por cobrar: abonos y saldo calculados hasta el cierre de la fecha final consultada. Un abono posterior ya no modifica el saldo de un corte anterior.",
+        "El reporte de ventas aplica el mismo corte a las ventas vinculadas con creditos y apartados. Cobranza conserva los abonos efectuados dentro del intervalo consultado.",
+        "Edicion de creditos: conserva la venta, folio y comprobantes originales; corrige el rechazo por folio duplicado.",
+        "Las notas liquidadas por completo no pueden modificarse. Los apartados entregados tampoco. La autorizacion de edicion se valida en el servidor mediante la clave registrada para el usuario y la nota.",
+        "Los cambios manuales de precio se permiten durante la captura inicial, con clave; no al editar una nota generada.",
+        "Editar apartados conserva sus abonos y fechas. Los ajustes de reserva mantienen el historial de movimientos.",
+        "Inventario de Apartados es virtual y de solo consulta. Las reservas reducen el disponible de la ubicacion de origen. Corregido el refresco de inventario cuando coincide con otra consulta en curso.",
+        "Se conservan las correcciones de impresion de la version 1.4.7."
       ],
-      "published_at": "2026-11-13T23:53:05Z",
-      "installer_name": "confandy_android_1.4.7.apk",
-      "sha256": "6485f42300914bfa198216131c001a42ddd89a0e4db1a217c6e275d2a7e28ba4"
+      "published_at": "2026-12-03T16:54:08Z",
+      "installer_name": "confandy_android_1.4.8.apk",
+      "sha256": "8023674debb56f3342e185eddcef1819db06fcedc36bc0b4ca206439bb0bed0e"
     }
   }
 }
