@@ -1,59 +1,59 @@
 {
-  "version": "1.4.8",
-  "build_number": 130,
-  "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.8/confandy_1.4.8_setup.exe",
+  "version": "1.4.9",
+  "build_number": 131,
+  "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.9/confandy_1.4.9_setup.exe",
   "release_notes": [
-    "Confandy 1.4.8 (130)",
-    "Reportes de apartados y por cobrar: abonos y saldo calculados hasta el cierre de la fecha final consultada. Un abono posterior ya no modifica el saldo de un corte anterior.",
-    "El reporte de ventas aplica el mismo corte a las ventas vinculadas con creditos y apartados. Cobranza conserva los abonos efectuados dentro del intervalo consultado.",
-    "Edicion de creditos: conserva la venta, folio y comprobantes originales; corrige el rechazo por folio duplicado.",
-    "Las notas liquidadas por completo no pueden modificarse. Los apartados entregados tampoco. La autorizacion de edicion se valida en el servidor mediante la clave registrada para el usuario y la nota.",
-    "Los cambios manuales de precio se permiten durante la captura inicial, con clave; no al editar una nota generada.",
-    "Editar apartados conserva sus abonos y fechas. Los ajustes de reserva mantienen el historial de movimientos.",
-    "Inventario de Apartados es virtual y de solo consulta. Las reservas reducen el disponible de la ubicacion de origen. Corregido el refresco de inventario cuando coincide con otra consulta en curso.",
-    "Se conservan las correcciones de impresion de la version 1.4.7."
+    "Confandy 1.4.9 - compilación 131",
+    "- Inventario de Apartados sin recargas por cada actualización del inventario general.",
+    "- Nuevo botón Ingresar mercancía: traslada existencias desde Tienda o Almacén al disponible para apartar. Requiere conexión y permiso para traspasos.",
+    "- Separa Disponible para apartar de Reservado para clientes. No se reutilizan piezas comprometidas.",
+    "- Nuevos apartados toman primero el disponible de Apartados; el faltante sale de Tienda o Almacén. Las partidas muestran la distribución estimada y se valida al guardar.",
+    "- Edición y cancelación devuelven las existencias a su origen correspondiente. Entregar no vuelve a descontar.",
+    "- Registrar regreso en Devoluciones abre un vale de salida por defecto.",
+    "- El corte muestra Cobranza de notas de crédito.",
+    "- Fin del día incluye el reporte de apartados creados en la fecha, con abonos y saldo al cierre; se omite si no hay movimientos, igual que las otras secciones."
   ],
-  "published_at": "2026-12-03T16:54:07Z",
-  "installer_name": "confandy_1.4.8_setup.exe",
-  "sha256": "344e07926627f15c9c4083aac7ec85ebc7097155294cbc1bec9414dcd7c2da76",
+  "published_at": "2026-12-09T16:58:52Z",
+  "installer_name": "confandy_1.4.9_setup.exe",
+  "sha256": "365cc331638286c16b56001377e9045c23c2f165501a35b88992b978feacb488",
   "platforms": {
     "windows": {
-      "version": "1.4.8",
-      "build_number": 130,
-      "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.8/confandy_1.4.8_setup.exe",
+      "version": "1.4.9",
+      "build_number": 131,
+      "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.9/confandy_1.4.9_setup.exe",
       "release_notes": [
-        "Confandy 1.4.8 (130)",
-        "Reportes de apartados y por cobrar: abonos y saldo calculados hasta el cierre de la fecha final consultada. Un abono posterior ya no modifica el saldo de un corte anterior.",
-        "El reporte de ventas aplica el mismo corte a las ventas vinculadas con creditos y apartados. Cobranza conserva los abonos efectuados dentro del intervalo consultado.",
-        "Edicion de creditos: conserva la venta, folio y comprobantes originales; corrige el rechazo por folio duplicado.",
-        "Las notas liquidadas por completo no pueden modificarse. Los apartados entregados tampoco. La autorizacion de edicion se valida en el servidor mediante la clave registrada para el usuario y la nota.",
-        "Los cambios manuales de precio se permiten durante la captura inicial, con clave; no al editar una nota generada.",
-        "Editar apartados conserva sus abonos y fechas. Los ajustes de reserva mantienen el historial de movimientos.",
-        "Inventario de Apartados es virtual y de solo consulta. Las reservas reducen el disponible de la ubicacion de origen. Corregido el refresco de inventario cuando coincide con otra consulta en curso.",
-        "Se conservan las correcciones de impresion de la version 1.4.7."
+        "Confandy 1.4.9 - compilación 131",
+        "- Inventario de Apartados sin recargas por cada actualización del inventario general.",
+        "- Nuevo botón Ingresar mercancía: traslada existencias desde Tienda o Almacén al disponible para apartar. Requiere conexión y permiso para traspasos.",
+        "- Separa Disponible para apartar de Reservado para clientes. No se reutilizan piezas comprometidas.",
+        "- Nuevos apartados toman primero el disponible de Apartados; el faltante sale de Tienda o Almacén. Las partidas muestran la distribución estimada y se valida al guardar.",
+        "- Edición y cancelación devuelven las existencias a su origen correspondiente. Entregar no vuelve a descontar.",
+        "- Registrar regreso en Devoluciones abre un vale de salida por defecto.",
+        "- El corte muestra Cobranza de notas de crédito.",
+        "- Fin del día incluye el reporte de apartados creados en la fecha, con abonos y saldo al cierre; se omite si no hay movimientos, igual que las otras secciones."
       ],
-      "published_at": "2026-12-03T16:54:07Z",
-      "installer_name": "confandy_1.4.8_setup.exe",
-      "sha256": "344e07926627f15c9c4083aac7ec85ebc7097155294cbc1bec9414dcd7c2da76"
+      "published_at": "2026-12-09T16:58:52Z",
+      "installer_name": "confandy_1.4.9_setup.exe",
+      "sha256": "365cc331638286c16b56001377e9045c23c2f165501a35b88992b978feacb488"
     },
     "android": {
-      "version": "1.4.8",
-      "build_number": 130,
-      "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.8/confandy_android_1.4.8.apk",
+      "version": "1.4.9",
+      "build_number": 131,
+      "download_url": "https://github.com/KevoMartinez256/confandy-updates/releases/download/v1.4.9/confandy_android_1.4.9.apk",
       "release_notes": [
-        "Confandy 1.4.8 (130)",
-        "Reportes de apartados y por cobrar: abonos y saldo calculados hasta el cierre de la fecha final consultada. Un abono posterior ya no modifica el saldo de un corte anterior.",
-        "El reporte de ventas aplica el mismo corte a las ventas vinculadas con creditos y apartados. Cobranza conserva los abonos efectuados dentro del intervalo consultado.",
-        "Edicion de creditos: conserva la venta, folio y comprobantes originales; corrige el rechazo por folio duplicado.",
-        "Las notas liquidadas por completo no pueden modificarse. Los apartados entregados tampoco. La autorizacion de edicion se valida en el servidor mediante la clave registrada para el usuario y la nota.",
-        "Los cambios manuales de precio se permiten durante la captura inicial, con clave; no al editar una nota generada.",
-        "Editar apartados conserva sus abonos y fechas. Los ajustes de reserva mantienen el historial de movimientos.",
-        "Inventario de Apartados es virtual y de solo consulta. Las reservas reducen el disponible de la ubicacion de origen. Corregido el refresco de inventario cuando coincide con otra consulta en curso.",
-        "Se conservan las correcciones de impresion de la version 1.4.7."
+        "Confandy 1.4.9 - compilación 131",
+        "- Inventario de Apartados sin recargas por cada actualización del inventario general.",
+        "- Nuevo botón Ingresar mercancía: traslada existencias desde Tienda o Almacén al disponible para apartar. Requiere conexión y permiso para traspasos.",
+        "- Separa Disponible para apartar de Reservado para clientes. No se reutilizan piezas comprometidas.",
+        "- Nuevos apartados toman primero el disponible de Apartados; el faltante sale de Tienda o Almacén. Las partidas muestran la distribución estimada y se valida al guardar.",
+        "- Edición y cancelación devuelven las existencias a su origen correspondiente. Entregar no vuelve a descontar.",
+        "- Registrar regreso en Devoluciones abre un vale de salida por defecto.",
+        "- El corte muestra Cobranza de notas de crédito.",
+        "- Fin del día incluye el reporte de apartados creados en la fecha, con abonos y saldo al cierre; se omite si no hay movimientos, igual que las otras secciones."
       ],
-      "published_at": "2026-12-03T16:54:08Z",
-      "installer_name": "confandy_android_1.4.8.apk",
-      "sha256": "8023674debb56f3342e185eddcef1819db06fcedc36bc0b4ca206439bb0bed0e"
+      "published_at": "2026-12-09T16:58:53Z",
+      "installer_name": "confandy_android_1.4.9.apk",
+      "sha256": "16223f79e03316c09d48289cd7e8d71c919bfeac7106d3ee6ab808794f33f923"
     }
   }
 }
